@@ -1,0 +1,289 @@
+
+/* ==================================
+   NAVBAR PRINCIPAL
+================================== */
+
+.bazuh-navbar {
+  width: 100%;
+
+  background: var(--surface);
+
+  border-bottom: 1px solid var(--border);
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+
+  position: relative;
+  z-index: 90;
+}
+
+/* ==================================
+   CONTAINER
+================================== */
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 48px;
+}
+
+/* ==================================
+   ITENS DE NAVEGAÇÃO
+================================== */
+
+.navbar-item {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 1;
+  gap: 8px;
+
+  min-height: 48px;
+  padding: 10px 14px;
+
+  background: transparent;
+
+  color: var(--text-primary);
+  border: none;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  white-space: nowrap;
+
+  transition: var(--transition);
+}
+
+.navbar-item > svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.navbar-item:hover {
+  color: var(--primary);
+  background: var(--surface-secondary);
+}
+
+/* ==================================
+   DIVISORES ENTRE OS ITENS
+================================== */
+
+.navbar-item:not(:last-child)::after {
+  content: '';
+
+  position: absolute;
+
+  top: 50%;
+  right: 0;
+
+  width: 1px;
+  height: 18px;
+
+  transform: translateY(-50%);
+
+  background: var(--border);
+}
+
+/* ==================================
+   LINHA DE DESTAQUE NO HOVER
+================================== */
+
+.navbar-item::before {
+  content: '';
+
+  position: absolute;
+
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+
+  height: 2px;
+
+  background: var(--primary);
+
+  transform: scaleX(0);
+
+  transition: transform 0.2s ease;
+}
+
+.navbar-item:hover::before,
+.navbar-item[data-state='open']::before {
+  transform: scaleX(1);
+}
+
+/* ==================================
+   BOTÃO DE CATEGORIAS
+================================== */
+
+.navbar-categories {
+  font-weight: 600;
+}
+
+.navbar-categories[data-state='open'] {
+  color: var(--primary);
+  background: var(--surface-secondary);
+}
+
+.categories-chevron {
+  transition: transform 0.2s ease;
+}
+
+.navbar-categories[data-state='open']
+.categories-chevron {
+  transform: rotate(180deg);
+}
+
+/* ==================================
+   DROPDOWN DE CATEGORIAS
+================================== */
+
+.navbar-dropdown {
+  width: min(280px, calc(100vw - 24px));
+
+  max-height: min(
+    70vh,
+    var(--radix-dropdown-menu-content-available-height)
+  );
+
+  overflow-y: auto;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+
+  padding: 6px 0;
+
+  box-shadow: var(--shadow-lg);
+
+  z-index: 500;
+
+  transform-origin:
+    var(--radix-dropdown-menu-content-transform-origin);
+
+  animation: navbar-dropdown-enter 0.18s ease;
+}
+
+/* TÍTULO DO DROPDOWN */
+
+.navbar-dropdown-label {
+  padding: 12px 18px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  color: var(--text-secondary);
+}
+
+.navbar-dropdown-separator {
+  height: 1px;
+
+  background: var(--border);
+
+  margin: 4px 12px;
+}
+
+/* ==================================
+   ITENS DO DROPDOWN
+================================== */
+
+.navbar-dropdown-item {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 43px;
+  padding: 10px 18px;
+
+  color: var(--text-primary);
+
+  font-size: 13px;
+
+  cursor: pointer;
+  outline: none;
+
+  user-select: none;
+
+  transition: var(--transition);
+}
+
+.navbar-dropdown-item > svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.navbar-dropdown-item[data-highlighted] {
+  background: #eaf1ff;
+  color: var(--primary);
+}
+
+.dropdown-arrow {
+  margin-left: auto;
+
+  color: var(--text-secondary) !important;
+}
+
+/* ==================================
+   ANIMAÇÃO DO DROPDOWN
+================================== */
+
+@keyframes navbar-dropdown-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==================================
+   NOTEBOOKS
+================================== */
+
+@media (max-width: 1200px) {
+
+  .navbar-item {
+    font-size: 12px;
+
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .navbar-item > svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .navbar-item .categories-chevron {
+    width: 13px;
+    height: 13px;
+  }
+
+}
+
+/* ==================================
+   TABLETS E CELULARES
+================================== */
+
+@media (max-width: 900px) {
+
+  .bazuh-navbar {
+    display: none;
+  }
+
+  .navbar-dropdown {
+    display: none;
+  }
+
+}

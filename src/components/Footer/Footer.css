@@ -1,0 +1,599 @@
+
+/* ==================================
+   FOOTER BAZUH
+================================== */
+
+.bazuh-footer {
+  width: 100%;
+
+  background: #102344;
+  color: #ffffff;
+
+  margin-top: 20px;
+}
+
+/* ==================================
+   VOLTAR AO TOPO
+================================== */
+
+.footer-back-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  width: 100%;
+  min-height: 42px;
+
+  padding: 12px;
+
+  background: #19365f;
+  color: #ffffff;
+
+  border: none;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.footer-back-top:hover {
+  background: #244a7c;
+}
+
+/* ==================================
+   CONTEÚDO PRINCIPAL
+================================== */
+
+.footer-main {
+  display: grid;
+
+  grid-template-columns:
+    1.4fr 1fr 1fr 1.2fr;
+
+  gap: 35px;
+
+  padding: 42px 0;
+}
+
+/* ==================================
+   IDENTIDADE DA LOJA
+================================== */
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  min-width: 0;
+}
+
+.footer-logo {
+  display: inline-block;
+
+  color: #ffffff;
+
+  font-size: 34px;
+  font-weight: 900;
+
+  letter-spacing: -1.5px;
+}
+
+.footer-slogan {
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer-description {
+  max-width: 280px;
+
+  color: #b8c6d9;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+.footer-location {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  color: #b8c6d9;
+
+  font-size: 12px;
+}
+
+.footer-location svg {
+  color: #93c5fd;
+  flex-shrink: 0;
+}
+
+/* ==================================
+   REDES SOCIAIS
+================================== */
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 5px;
+}
+
+.footer-social-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.1);
+
+  border-radius: 50%;
+
+  transition: var(--transition);
+}
+
+.footer-social-button:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+
+  transform: translateY(-3px);
+}
+
+/* ==================================
+   COLUNAS DE NAVEGAÇÃO
+================================== */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+}
+
+.footer-column h3,
+.footer-services h3 {
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+
+  gap: 13px;
+}
+
+.footer-links button {
+  padding: 0;
+
+  background: transparent;
+
+  border: none;
+
+  color: #b8c6d9;
+
+  font-size: 13px;
+  line-height: 1.5;
+
+  text-align: left;
+
+  transition: var(--transition);
+}
+
+.footer-links button:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ==================================
+   WHATSAPP
+================================== */
+
+.footer-whatsapp {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 20px;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  color: #ffffff;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.12);
+
+  border-radius: var(--radius-md);
+
+  text-align: left;
+
+  transition: var(--transition);
+}
+
+.footer-whatsapp > svg {
+  flex-shrink: 0;
+
+  color: #4ade80;
+}
+
+.footer-whatsapp > div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.footer-whatsapp strong {
+  font-size: 12px;
+}
+
+.footer-whatsapp span {
+  color: #b8c6d9;
+
+  font-size: 11px;
+}
+
+.footer-whatsapp:hover {
+  background: rgba(34, 197, 94, 0.12);
+
+  border-color: #22c55e;
+}
+
+/* ==================================
+   PAGAMENTO E SEGURANÇA
+================================== */
+
+.footer-services {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 30px;
+
+  padding: 28px 0;
+
+  border-top: 1px solid
+    rgba(255, 255, 255, 0.12);
+}
+
+.footer-payment-methods {
+  display: flex;
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+}
+
+.footer-payment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+
+  min-width: 56px;
+  height: 37px;
+
+  padding: 6px 10px;
+
+  background: #ffffff;
+
+  color: #172033;
+
+  border-radius: 5px;
+}
+
+.footer-payment span {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* ==================================
+   SEGURANÇA
+================================== */
+
+.footer-security-items {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 20px;
+}
+
+.footer-security-item {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  color: #b8c6d9;
+
+  font-size: 11px;
+}
+
+.footer-security-item svg {
+  color: #93c5fd;
+
+  flex-shrink: 0;
+}
+
+/* ==================================
+   RODAPÉ INFERIOR
+================================== */
+
+.footer-bottom {
+  width: 100%;
+
+  background: #0b192e;
+
+  border-top: 1px solid
+    rgba(255, 255, 255, 0.05);
+}
+
+.footer-bottom-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.footer-company {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.footer-company p {
+  color: #cbd5e1;
+
+  font-size: 12px;
+}
+
+.footer-company span {
+  color: #94a3b8;
+
+  font-size: 11px;
+}
+
+.footer-bottom-links {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  color: #64748b;
+
+  font-size: 11px;
+}
+
+.footer-bottom-links button {
+  background: transparent;
+
+  border: none;
+
+  color: #b8c6d9;
+
+  font-size: 11px;
+}
+
+.footer-bottom-links button:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ==================================
+   NOTEBOOKS
+================================== */
+
+@media (max-width: 1200px) {
+
+  .footer-main {
+    gap: 24px;
+  }
+
+  .footer-security-items {
+    gap: 12px;
+  }
+
+}
+
+/* ==================================
+   TABLETS
+================================== */
+
+@media (max-width: 900px) {
+
+  .footer-main {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 35px 25px;
+
+    padding: 30px 0;
+  }
+
+  .footer-services {
+    flex-direction: column;
+
+    gap: 25px;
+  }
+
+  .footer-bottom-container {
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 15px;
+  }
+
+}
+
+/* ==================================
+   CELULARES
+================================== */
+
+@media (max-width: 600px) {
+
+  .bazuh-footer {
+    margin-top: 12px;
+  }
+
+  .footer-main {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 25px 16px;
+
+    padding: 25px 0;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding-bottom: 22px;
+
+    border-bottom: 1px solid
+      rgba(255, 255, 255, 0.1);
+  }
+
+  .footer-main > .footer-column:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo {
+    font-size: 30px;
+  }
+
+  .footer-description {
+    max-width: 290px;
+
+    font-size: 12px;
+  }
+
+  .footer-column h3,
+  .footer-services h3 {
+    font-size: 14px;
+
+    margin-bottom: 15px;
+  }
+
+  .footer-links {
+    gap: 12px;
+  }
+
+  .footer-links button {
+    font-size: 12px;
+  }
+
+  .footer-whatsapp {
+    max-width: 100%;
+
+    padding: 14px;
+  }
+
+  .footer-services {
+    padding: 22px 0;
+
+    gap: 24px;
+  }
+
+  .footer-payment-methods {
+    gap: 6px;
+  }
+
+  .footer-payment {
+    min-width: 46px;
+
+    height: 32px;
+
+    padding: 4px 7px;
+  }
+
+  .footer-payment svg {
+    max-width: 27px;
+  }
+
+  .footer-security-items {
+    gap: 15px;
+  }
+
+  .footer-security-item {
+    font-size: 10px;
+  }
+
+  .footer-security-item svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .footer-bottom-container {
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  .footer-company p {
+    font-size: 11px;
+  }
+
+  .footer-company span {
+    font-size: 10px;
+  }
+
+}
+
+/* ==================================
+   CELULARES COMPACTOS
+================================== */
+
+@media (max-width: 360px) {
+
+  .footer-main {
+    column-gap: 10px;
+  }
+
+  .footer-links button {
+    font-size: 11px;
+  }
+
+  .footer-security-items {
+    flex-direction: column;
+  }
+
+}

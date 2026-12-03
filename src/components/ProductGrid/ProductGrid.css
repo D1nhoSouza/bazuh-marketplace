@@ -1,0 +1,355 @@
+
+/* ==================================
+   VITRINE DE PRODUTOS BAZUH
+================================== */
+
+.bazuh-product-grid {
+  width: 100%;
+  padding: 22px 0 8px;
+}
+
+/* ==================================
+   CABEÇALHO DA VITRINE
+================================== */
+
+.product-grid-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 16px;
+
+  margin-bottom: 16px;
+}
+
+.product-grid-heading {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+  min-width: 0;
+}
+
+.product-grid-title {
+  color: var(--text-primary);
+
+  font-size: 23px;
+  font-weight: 600;
+
+  line-height: 1.3;
+}
+
+.product-grid-subtitle {
+  color: var(--text-secondary);
+
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* ==================================
+   AÇÕES DA VITRINE
+================================== */
+
+.product-grid-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+/* VER TODOS */
+
+.product-grid-view-all {
+  display: flex;
+  align-items: center;
+
+  gap: 4px;
+
+  padding: 6px 0;
+
+  background: transparent;
+  color: var(--primary);
+
+  border: none;
+
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+
+  transition: var(--transition);
+}
+
+.product-grid-view-all:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+/* ==================================
+   NAVEGAÇÃO
+================================== */
+
+.product-grid-navigation {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.product-grid-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+
+  background: var(--surface);
+  color: var(--primary);
+
+  border: 1px solid var(--border);
+  border-radius: 50%;
+
+  box-shadow: var(--shadow-sm);
+
+  transition: var(--transition);
+}
+
+.product-grid-arrow:hover:not(:disabled) {
+  background: var(--primary);
+  color: white;
+
+  border-color: var(--primary);
+}
+
+.product-grid-arrow:disabled {
+  color: #cbd5e1;
+  background: #f8fafc;
+
+  box-shadow: none;
+
+  cursor: not-allowed;
+}
+
+/* ==================================
+   SWIPER
+================================== */
+
+.product-grid-swiper {
+  width: 100%;
+
+  padding-top: 5px;
+  padding-bottom: 14px;
+
+  overflow: hidden;
+}
+
+.product-grid-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.product-grid-swiper .swiper-slide {
+  display: flex;
+
+  height: auto;
+  min-width: 0;
+}
+
+.product-grid-swiper .product-card {
+  width: 100%;
+  height: 100%;
+}
+
+/* ==================================
+   SKELETON DE CARREGAMENTO
+================================== */
+
+.product-grid-skeleton {
+  display: grid;
+
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+.product-skeleton-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  padding: 15px;
+
+  min-width: 0;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+/* ==================================
+   VITRINE VAZIA
+================================== */
+
+.product-grid-empty {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  min-height: 220px;
+
+  padding: 35px 20px;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+
+  text-align: center;
+
+  color: var(--text-secondary);
+}
+
+.product-grid-empty svg {
+  color: #94a3b8;
+}
+
+.product-grid-empty h3 {
+  color: var(--text-primary);
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.product-grid-empty p {
+  font-size: 13px;
+}
+
+/* ==================================
+   NOTEBOOKS
+================================== */
+
+@media (max-width: 1199px) {
+
+  .product-grid-skeleton {
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+  }
+
+  .product-skeleton-card:nth-child(n+5) {
+    display: none;
+  }
+
+}
+
+/* ==================================
+   TABLETS
+================================== */
+
+@media (max-width: 900px) {
+
+  .bazuh-product-grid {
+    padding: 18px 0 5px;
+  }
+
+  .product-grid-title {
+    font-size: 20px;
+  }
+
+  .product-grid-subtitle {
+    font-size: 12px;
+  }
+
+  .product-grid-navigation {
+    display: none;
+  }
+
+  .product-grid-skeleton {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .product-skeleton-card:nth-child(n+4) {
+    display: none;
+  }
+
+}
+
+/* ==================================
+   CELULARES
+================================== */
+
+@media (max-width: 599px) {
+
+  .bazuh-product-grid {
+    padding: 15px 0 4px;
+  }
+
+  .product-grid-header {
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .product-grid-title {
+    font-size: 17px;
+  }
+
+  .product-grid-subtitle {
+    font-size: 11px;
+  }
+
+  .product-grid-actions {
+    gap: 6px;
+  }
+
+  .product-grid-view-all {
+    font-size: 11px;
+  }
+
+  .product-grid-view-all svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .product-grid-skeleton {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+  }
+
+  .product-skeleton-card {
+    padding: 10px;
+  }
+
+  .product-skeleton-card:nth-child(n+3) {
+    display: none;
+  }
+
+}
+
+/* ==================================
+   CELULARES COMPACTOS
+================================== */
+
+@media (max-width: 360px) {
+
+  .product-grid-title {
+    font-size: 15px;
+  }
+
+  .product-grid-view-all {
+    font-size: 10px;
+  }
+
+  .product-grid-subtitle {
+    font-size: 10px;
+  }
+
+}

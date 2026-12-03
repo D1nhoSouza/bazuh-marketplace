@@ -1,0 +1,406 @@
+
+/* ==================================
+   CATEGORIAS BAZUH
+================================== */
+
+.bazuh-categories {
+  width: 100%;
+  padding: 24px 0 10px;
+}
+
+/* ==================================
+   CABEÇALHO
+================================== */
+
+.categories-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 16px;
+
+  margin-bottom: 18px;
+}
+
+.categories-heading {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  min-width: 0;
+}
+
+.categories-title {
+  color: var(--text-primary);
+
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.categories-subtitle {
+  color: var(--text-secondary);
+
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* ==================================
+   AÇÕES
+================================== */
+
+.categories-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  flex-shrink: 0;
+}
+
+.categories-view-all {
+  display: flex;
+  align-items: center;
+
+  gap: 4px;
+
+  padding: 6px 0;
+
+  background: transparent;
+  color: var(--primary);
+
+  border: none;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.categories-view-all:hover {
+  text-decoration: underline;
+}
+
+/* ==================================
+   SETAS DE NAVEGAÇÃO
+================================== */
+
+.categories-navigation {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.categories-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+
+  background: var(--surface);
+  color: var(--primary);
+
+  border: 1px solid var(--border);
+  border-radius: 50%;
+
+  box-shadow: var(--shadow-sm);
+
+  transition: var(--transition);
+}
+
+.categories-arrow:hover:not(:disabled) {
+  background: var(--primary);
+  color: #ffffff;
+
+  border-color: var(--primary);
+}
+
+.categories-arrow:disabled {
+  color: #cbd5e1;
+  background: #f8fafc;
+
+  box-shadow: none;
+
+  cursor: not-allowed;
+}
+
+/* ==================================
+   SWIPER
+================================== */
+
+.categories-swiper {
+  width: 100%;
+
+  padding-top: 5px;
+  padding-bottom: 12px;
+}
+
+.categories-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.categories-swiper .swiper-slide {
+  display: flex;
+
+  height: auto;
+  min-width: 0;
+}
+
+/* ==================================
+   CARD DA CATEGORIA
+================================== */
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 14px;
+
+  width: 100%;
+  height: 100%;
+  min-height: 150px;
+
+  padding: 20px 8px 16px;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* ==================================
+   ÍCONE DA CATEGORIA
+================================== */
+
+.category-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 72px;
+  height: 72px;
+
+  flex-shrink: 0;
+
+  background: #edf3ff;
+  color: var(--primary);
+
+  border-radius: 50%;
+
+  transition: var(--transition);
+}
+
+.category-icon svg {
+  width: 36px;
+  height: 36px;
+}
+
+.category-icon img {
+  display: block;
+
+  width: 75%;
+  height: 75%;
+
+  object-fit: contain;
+}
+
+/* ==================================
+   NOME DA CATEGORIA
+================================== */
+
+.category-name {
+  display: block;
+
+  width: 100%;
+
+  color: var(--text-primary);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 1.4;
+
+  text-align: center;
+
+  overflow-wrap: anywhere;
+}
+
+/* ==================================
+   EFEITOS DE INTERAÇÃO
+================================== */
+
+@media (hover: hover) {
+
+  .category-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #a9c4fb;
+
+    box-shadow: var(--shadow-md);
+  }
+
+  .category-card:hover .category-icon {
+    background: var(--primary);
+    color: #ffffff;
+  }
+
+  .category-card:hover .category-name {
+    color: var(--primary);
+  }
+
+}
+
+.category-card:focus-visible {
+  outline-offset: -3px;
+}
+
+.category-card:active {
+  transform: scale(0.98);
+}
+
+/* ==================================
+   TABLETS
+================================== */
+
+@media (max-width: 900px) {
+
+  .bazuh-categories {
+    padding: 18px 0 6px;
+  }
+
+  .categories-title {
+    font-size: 20px;
+  }
+
+  .categories-subtitle {
+    font-size: 12px;
+  }
+
+  .categories-navigation {
+    display: none;
+  }
+
+  .category-card {
+    min-height: 135px;
+
+    padding: 16px 10px;
+
+    gap: 12px;
+  }
+
+  .category-icon {
+    width: 62px;
+    height: 62px;
+  }
+
+  .category-icon svg {
+    width: 30px;
+    height: 30px;
+  }
+
+}
+
+/* ==================================
+   CELULARES
+================================== */
+
+@media (max-width: 599px) {
+
+  .bazuh-categories {
+    padding: 15px 0 5px;
+  }
+
+  .categories-header {
+    margin-bottom: 12px;
+
+    gap: 8px;
+  }
+
+  .categories-title {
+    font-size: 17px;
+  }
+
+  .categories-subtitle {
+    font-size: 11px;
+  }
+
+  .categories-view-all {
+    font-size: 11px;
+  }
+
+  .categories-view-all svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .category-card {
+    min-height: 115px;
+
+    gap: 10px;
+
+    padding: 12px 6px;
+
+    border-radius: var(--radius-md);
+  }
+
+  .category-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .category-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .category-name {
+    font-size: 11px;
+  }
+
+}
+
+/* ==================================
+   CELULARES COMPACTOS
+================================== */
+
+@media (max-width: 360px) {
+
+  .categories-title {
+    font-size: 15px;
+  }
+
+  .categories-subtitle {
+    font-size: 10px;
+  }
+
+  .category-name {
+    font-size: 10px;
+  }
+
+  .category-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .category-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+}

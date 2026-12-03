@@ -1,0 +1,280 @@
+
+/* ==================================
+   BARRA DE BENEFÍCIOS BAZUH
+================================== */
+
+.bazuh-benefits {
+  width: 100%;
+
+  position: relative;
+
+  padding: 18px 0 8px;
+}
+
+/* ==================================
+   CONTAINER PRINCIPAL
+================================== */
+
+.benefits-container {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  align-items: stretch;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  overflow: hidden;
+}
+
+/* ==================================
+   BENEFÍCIO INDIVIDUAL
+================================== */
+
+.benefit-item {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  min-width: 0;
+  min-height: 90px;
+
+  padding: 18px 14px;
+
+  background: transparent;
+
+  border: none;
+
+  text-align: left;
+
+  transition: var(--transition);
+}
+
+/* DIVISÓRIAS */
+
+.benefit-item:not(:last-child)::after {
+  content: '';
+
+  position: absolute;
+
+  top: 20%;
+  right: 0;
+
+  width: 1px;
+  height: 60%;
+
+  background: var(--border);
+}
+
+/* ==================================
+   ÍCONES
+================================== */
+
+.benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  color: var(--primary);
+
+  transition: var(--transition);
+}
+
+.benefit-icon svg {
+  width: 32px;
+  height: 32px;
+
+  stroke-width: 1.7;
+}
+
+/* ==================================
+   CONTEÚDO
+================================== */
+
+.benefit-content {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  min-width: 0;
+}
+
+.benefit-title {
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.35;
+
+  color: var(--text-primary);
+}
+
+.benefit-description {
+  font-size: 11px;
+
+  line-height: 1.4;
+
+  color: var(--text-secondary);
+}
+
+/* ==================================
+   EFEITOS DE INTERAÇÃO
+================================== */
+
+@media (hover: hover) {
+
+  .benefit-item:hover {
+    background: #f5f8ff;
+  }
+
+  .benefit-item:hover .benefit-icon {
+    transform: translateY(-3px);
+  }
+
+  .benefit-item:hover .benefit-title {
+    color: var(--primary);
+  }
+
+}
+
+.benefit-item:focus-visible {
+  outline-offset: -3px;
+}
+
+/* ==================================
+   NOTEBOOKS
+================================== */
+
+@media (max-width: 1200px) {
+
+  .benefit-item {
+    padding: 16px 12px;
+    gap: 10px;
+  }
+
+  .benefit-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .benefit-title {
+    font-size: 12px;
+  }
+
+  .benefit-description {
+    font-size: 11px;
+  }
+
+}
+
+/* ==================================
+   TABLETS
+================================== */
+
+@media (max-width: 900px) {
+
+  .bazuh-benefits {
+    padding: 14px 0 6px;
+  }
+
+  .benefits-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefit-item {
+    min-height: 80px;
+
+    justify-content: flex-start;
+
+    padding: 15px 20px;
+  }
+
+  .benefit-item:nth-child(2)::after {
+    display: none;
+  }
+
+  .benefit-item:nth-child(-n+2) {
+    border-bottom: 1px solid var(--border);
+  }
+
+}
+
+/* ==================================
+   CELULARES
+================================== */
+
+@media (max-width: 600px) {
+
+  .bazuh-benefits {
+    padding: 10px 0 5px;
+  }
+
+  .benefits-container {
+    border-radius: var(--radius-md);
+  }
+
+  .benefit-item {
+    flex-direction: column;
+
+    justify-content: flex-start;
+    align-items: center;
+
+    min-height: 100px;
+
+    gap: 8px;
+
+    padding: 14px 8px;
+
+    text-align: center;
+  }
+
+  .benefit-content {
+    align-items: center;
+    gap: 4px;
+  }
+
+  .benefit-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .benefit-title {
+    font-size: 11px;
+  }
+
+  .benefit-description {
+    font-size: 10px;
+  }
+
+}
+
+/* ==================================
+   CELULARES COMPACTOS
+================================== */
+
+@media (max-width: 360px) {
+
+  .benefit-item {
+    padding: 12px 6px;
+  }
+
+  .benefit-title {
+    font-size: 10px;
+  }
+
+  .benefit-description {
+    font-size: 9px;
+  }
+
+}
