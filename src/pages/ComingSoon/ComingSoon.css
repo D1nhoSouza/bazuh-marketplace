@@ -1,0 +1,181 @@
+
+/* ==================================
+   PÁGINAS EM DESENVOLVIMENTO
+================================== */
+
+.coming-soon-page {
+  width: 100%;
+  padding: 40px 0;
+}
+
+.coming-soon-card {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 18px;
+
+  min-height: 440px;
+
+  padding: 40px 20px;
+
+  background: var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  text-align: center;
+}
+
+.coming-soon-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 110px;
+  height: 110px;
+
+  background: #edf3ff;
+  color: var(--primary);
+
+  border-radius: 50%;
+}
+
+.coming-soon-label {
+  color: var(--primary);
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.coming-soon-card h1 {
+  color: var(--text-primary);
+
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.coming-soon-card p {
+  max-width: 420px;
+
+  color: var(--text-secondary);
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.coming-soon-status {
+  padding: 7px 14px;
+
+  background: #fff4df;
+  color: #92400e;
+
+  border-radius: 30px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.coming-soon-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 12px;
+}
+
+.coming-soon-primary,
+.coming-soon-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  min-height: 42px;
+
+  padding: 10px 20px;
+
+  border-radius: var(--radius-md);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  text-decoration: none;
+
+  transition: var(--transition);
+}
+
+.coming-soon-primary {
+  background: var(--primary);
+  color: #ffffff;
+
+  border: 1px solid var(--primary);
+}
+
+.coming-soon-primary:hover {
+  background: var(--primary-dark);
+}
+
+.coming-soon-secondary {
+  background: transparent;
+  color: var(--primary);
+
+  border: 1px solid var(--primary);
+}
+
+.coming-soon-secondary:hover {
+  background: #edf3ff;
+}
+
+@media (max-width: 600px) {
+
+  .coming-soon-page {
+    padding: 20px 0;
+  }
+
+  .coming-soon-card {
+    min-height: 380px;
+
+    padding: 30px 16px;
+  }
+
+  .coming-soon-card h1 {
+    font-size: 23px;
+  }
+
+  .coming-soon-card p {
+    font-size: 13px;
+  }
+
+  .coming-soon-icon {
+    width: 85px;
+    height: 85px;
+  }
+
+  .coming-soon-icon svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  .coming-soon-primary,
+  .coming-soon-secondary {
+    font-size: 12px;
+
+    padding: 10px 14px;
+  }
+
+}
+

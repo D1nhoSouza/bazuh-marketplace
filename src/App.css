@@ -1,21 +1,9 @@
+/* ==================================
+   BAZUH MARKETPLACE
 
-/* ESTRUTURA PRINCIPAL DO MARKETPLACE */
+   Estilos de layout:
+   src/layouts/MainLayout/MainLayout.css
 
-.bazuh-app {
-  width: 100%;
-  min-height: 100vh;
-
-  display: flex;
-  flex-direction: column;
-
-  background: var(--background);
-}
-
-.main-content {
-  width: 100%;
-  flex: 1;
-
-  min-width: 0;
-
-  padding-bottom: 30px;
-}
+   Estilos globais:
+   src/styles/global.css
+================================== */
