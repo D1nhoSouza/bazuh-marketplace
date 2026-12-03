@@ -14,36 +14,20 @@ import NotFound from '../pages/NotFound/NotFound'
 
 import ScrollToTop from '../components/ScrollToTop/ScrollToTop'
 
+import Catalog from '../pages/Catalog/Catalogo'
+
 import { ROUTES } from '../config/routes'
 
 /* PÁGINAS EM DESENVOLVIMENTO */
 
 const pendingRoutes = [
 
-  {
-    path: ROUTES.PRODUCTS,
-    title: 'Todos os produtos',
-  },
 
   {
     path: ROUTES.PRODUCT,
     title: 'Detalhes do produto',
   },
 
-  {
-    path: ROUTES.CATEGORY,
-    title: 'Categoria de produtos',
-  },
-
-  {
-    path: ROUTES.SEARCH,
-    title: 'Resultados da pesquisa',
-  },
-
-  {
-    path: ROUTES.OFFERS,
-    title: 'Ofertas da BAZUH',
-  },
 
   {
     path: ROUTES.NEW_PRODUCTS,
@@ -155,6 +139,36 @@ export default function AppRoutes() {
         <Route element={<MainLayout />}>
 
           {/* HOME */}
+
+
+          {/* CATÁLOGO */}
+
+          <Route
+            path={ROUTES.PRODUCTS}
+            element={<Catalog />}
+          />
+
+          {/* CATEGORIAS */}
+
+          <Route
+            path={ROUTES.CATEGORY}
+            element={<Catalog />}
+          />
+
+          {/* PESQUISA */}
+
+          <Route
+            path={ROUTES.SEARCH}
+            element={<Catalog mode="search" />}
+          />
+
+          {/* OFERTAS */}
+
+          <Route
+            path={ROUTES.OFFERS}
+            element={<Catalog mode="offers" />}
+          />
+
 
           <Route
             path={ROUTES.HOME}

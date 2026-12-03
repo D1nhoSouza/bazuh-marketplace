@@ -11,7 +11,13 @@ import DeliveryBanner from '../../components/DeliveryBanner/DeliveryBanner'
 
 import { products } from '../../data/products'
 
+import { useNavigate } from 'react-router-dom'
+
+import { ROUTES } from '../../config/routes'
+
 export default function Home() {
+
+  const navigate = useNavigate()
 
   /* DESTAQUES */
 
@@ -53,11 +59,9 @@ export default function Home() {
       {/* DESTAQUES */}
 
       <ProductGrid
-
         title="Destaques da BAZUH"
-
         products={featuredProducts}
-
+        onViewAll={() => navigate(ROUTES.PRODUCTS)}
       />
 
       {/* BANNER DE ENTREGA */}
@@ -67,13 +71,10 @@ export default function Home() {
       {/* VITRINE GAMER */}
 
       <ProductGrid
-
         title="Mundo Gamer"
-
         subtitle="Encontre os acessórios para seu setup"
-
         products={gamerProducts}
-
+        onViewAll={() => navigate(ROUTES.PRODUCTS)}
       />
 
     </>

@@ -30,11 +30,16 @@ import type { Category } from '../../types/category'
 
 import { categories } from '../../data/categories'
 
-import { showInfo } from '../../utils/alerts'
-
 import 'swiper/css'
 
 import './Categories.css'
+
+import { useNavigate } from 'react-router-dom'
+
+import {
+  ROUTES,
+  categoryRoute
+} from '../../config/routes'
 
 /* ÍCONES DAS CATEGORIAS */
 
@@ -54,6 +59,8 @@ const categoryIcons: Record<string, LucideIcon> = {
 }
 
 export default function Categories() {
+
+  const navigate = useNavigate()
 
   const [swiper, setSwiper] =
     useState<SwiperInstance | null>(null)
@@ -90,22 +97,26 @@ export default function Categories() {
 
   /* SELECIONAR CATEGORIA */
 
+
   function handleCategory(category: Category) {
 
-    showInfo(
-      category.name,
-      category.description
+    if (category.slug === 'todos') {
+
+      navigate(ROUTES.PRODUCTS)
+
+      return
+    }
+
+    navigate(
+      categoryRoute(category.slug)
     )
   }
 
-  /* VISUALIZAR TODAS */
 
   function handleViewAll() {
 
-    showInfo(
-      'Categorias BAZUH',
-      'Em breve você poderá navegar por todos os departamentos da loja.'
-    )
+    navigate(ROUTES.PRODUCTS)
+
   }
 
   if (activeCategories.length === 0) {

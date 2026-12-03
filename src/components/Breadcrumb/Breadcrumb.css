@@ -1,0 +1,53 @@
+
+.bazuh-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 7px;
+
+  padding: 5px 0;
+
+  color: var(--text-secondary);
+
+  font-size: 12px;
+}
+
+.bazuh-breadcrumb a {
+  color: var(--primary);
+
+  text-decoration: none;
+}
+
+.bazuh-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-home,
+.breadcrumb-item {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 7px;
+}
+
+.breadcrumb-separator {
+  color: #94a3b8;
+
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+
+  .bazuh-breadcrumb {
+    font-size: 11px;
+
+    gap: 4px;
+  }
+
+  .breadcrumb-home,
+  .breadcrumb-item {
+    gap: 4px;
+  }
+
+}
